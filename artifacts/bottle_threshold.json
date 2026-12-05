@@ -1,0 +1,8 @@
+{
+    "category": "bottle",
+    "threshold": 1.399990051984787,
+    "quantile": 0.95,
+    "alpha": 0.05,
+    "num_calibration_images": 20,
+    "scoring": "max_nearest_neighbor_distance"
+}

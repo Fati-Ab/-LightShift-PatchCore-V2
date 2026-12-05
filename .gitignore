@@ -1,0 +1,21 @@
+# Environnement virtuel
+.venv/
+venv/
+
+# Dataset MVTec AD
+data/
+
+# Python
+__pycache__/
+*.pyc
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Fichiers volumineux
+*.npy
+*.npz
+
+# Configuration locale
+.vscode/
+.env

@@ -1,0 +1,2 @@
+method,category,lighting,threshold,accuracy,precision,recall,f1_score,fpr,image_auroc,average_precision,pixel_auroc,aupro,TN,FP,FN,TP,latency_mean_ms,latency_median_ms,latency_p95_ms,memory_bank_mib,coreset_time_s,calibration_time_s
+PatchCore Baseline,bottle,original,1.399990051984787,0.9879518072289156,0.984375,1.0,0.9921259842519685,0.05,1.0,0.9999999999999998,0.9817837533555582,0.9318290793279868,19,1,0,63,281.57244820192636,259.56201553344727,376.98869705200184,11.36865234375,102.29215097427368,5.542693853378296
