@@ -1,0 +1,4 @@
+method,num_patches,memory_mib
+Baseline,7761,11.36865234375
+B2-A,7761,11.36865234375
+B2-B,7761,11.36865234375
