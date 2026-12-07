@@ -1,0 +1,13 @@
+category,method,memory_bank_mib,alignment_mib,persistent_total_mib,alignment_source
+bottle,Baseline,11.36865234375,0.0,11.36865234375,Aucun alignement
+bottle,B2-A,11.36865234375,,,Indisponible
+bottle,B2-B,11.36865234375,,,Indisponible
+bottle,B2-C,11.36865234375,7.8857421875,19.25439453125,b2c_latency.csv
+grid,Baseline,17.68505859375,0.0,17.68505859375,Aucun alignement
+grid,B2-A,17.68505859375,0.076171875,17.76123046875,b2_memory.csv
+grid,B2-B,17.68505859375,,,Indisponible
+grid,B2-C,17.68505859375,7.8857421875,25.57080078125,b2c_memory.csv
+toothbrush,Baseline,2.9853515625,0.0,2.9853515625,Aucun alignement
+toothbrush,B2-A,2.9853515625,0.076171875,3.0615234375,b2_memory.csv
+toothbrush,B2-B,2.9853515625,0.0029296875,2.98828125,b2b_memory.csv
+toothbrush,B2-C,2.9853515625,7.8857421875,10.87109375,b2c_memory.csv

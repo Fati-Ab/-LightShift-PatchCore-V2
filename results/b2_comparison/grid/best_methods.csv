@@ -1,0 +1,79 @@
+scope,transformation,metric,direction,method,value,tie
+shifted,Toutes,accuracy,max,B2-C,0.8115384615384615,False
+shifted,Toutes,precision,max,B2-A,0.9539374279111688,False
+shifted,Toutes,recall,max,B2-B,1.0,False
+shifted,Toutes,f1_score,max,B2-C,0.8784552598685197,False
+shifted,Toutes,fpr,min,B2-A,0.09761904761904759,False
+shifted,Toutes,image_auroc,max,B2-A,0.8972848788638264,False
+shifted,Toutes,average_precision,max,B2-A,0.9511291880752568,False
+shifted,Toutes,pixel_auroc,max,B2-B,0.9271855032866341,False
+shifted,Toutes,aupro,max,B2-B,0.8061853806709145,False
+shifted,Toutes,TN,max,B2-A,18.95,False
+shifted,Toutes,FP,min,B2-A,2.05,False
+shifted,Toutes,FN,min,B2-B,0.0,False
+shifted,Toutes,TP,max,B2-B,57.0,False
+shifted_by_transformation,Brightness,accuracy,max,B2-C,0.8108974358974359,False
+shifted_by_transformation,Brightness,precision,max,B2-A,0.9669608197047221,False
+shifted_by_transformation,Brightness,recall,max,B2-B,1.0,False
+shifted_by_transformation,Brightness,f1_score,max,B2-C,0.8794408602150537,False
+shifted_by_transformation,Brightness,fpr,min,B2-A,0.05952380952380951,False
+shifted_by_transformation,Brightness,image_auroc,max,B2-A,0.900375939849624,False
+shifted_by_transformation,Brightness,average_precision,max,B2-A,0.9541477130221796,False
+shifted_by_transformation,Brightness,pixel_auroc,max,B2-B,0.9312150731764794,False
+shifted_by_transformation,Brightness,aupro,max,B2-B,0.8120198957874236,False
+shifted_by_transformation,Brightness,TN,max,B2-A,19.75,False
+shifted_by_transformation,Brightness,FP,min,B2-A,1.25,False
+shifted_by_transformation,Brightness,FN,min,B2-B,0.0,False
+shifted_by_transformation,Brightness,TP,max,B2-B,57.0,False
+shifted_by_transformation,Contrast,accuracy,max,B2-C,0.8044871794871795,False
+shifted_by_transformation,Contrast,precision,max,B2-A,0.9729059416559417,False
+shifted_by_transformation,Contrast,recall,max,B2-B,1.0,False
+shifted_by_transformation,Contrast,f1_score,max,B2-C,0.8729858478417055,False
+shifted_by_transformation,Contrast,fpr,min,B2-A,0.0476190476190476,False
+shifted_by_transformation,Contrast,image_auroc,max,B2-A,0.9241854636591478,False
+shifted_by_transformation,Contrast,average_precision,max,B2-A,0.9630010473225485,False
+shifted_by_transformation,Contrast,pixel_auroc,max,B2-B,0.9346423346652868,False
+shifted_by_transformation,Contrast,aupro,max,B2-B,0.81927000866443,False
+shifted_by_transformation,Contrast,TN,max,B2-A,20.0,False
+shifted_by_transformation,Contrast,FP,min,B2-A,1.0,False
+shifted_by_transformation,Contrast,FN,min,B2-B,0.0,False
+shifted_by_transformation,Contrast,TP,max,B2-B,57.0,False
+shifted_by_transformation,Gamma,accuracy,max,B2-C,0.8269230769230769,False
+shifted_by_transformation,Gamma,precision,max,B2-A,0.9725769942875206,False
+shifted_by_transformation,Gamma,recall,max,B2-B,1.0,False
+shifted_by_transformation,Gamma,f1_score,max,B2-C,0.8874196399871425,False
+shifted_by_transformation,Gamma,fpr,min,B2-A,0.0476190476190476,False
+shifted_by_transformation,Gamma,image_auroc,max,B2-A,0.9218880534670009,False
+shifted_by_transformation,Gamma,average_precision,max,B2-A,0.9631335834997224,False
+shifted_by_transformation,Gamma,pixel_auroc,max,Baseline,0.9387752657691751,False
+shifted_by_transformation,Gamma,aupro,max,B2-B,0.820034254238673,False
+shifted_by_transformation,Gamma,TN,max,B2-A,20.0,False
+shifted_by_transformation,Gamma,FP,min,B2-A,1.0,False
+shifted_by_transformation,Gamma,FN,min,B2-B,0.0,False
+shifted_by_transformation,Gamma,TP,max,B2-B,57.0,False
+shifted_by_transformation,Color Temperature,accuracy,max,B2-C,0.8237179487179487,False
+shifted_by_transformation,Color Temperature,precision,max,B2-A,0.9663955325720032,False
+shifted_by_transformation,Color Temperature,recall,max,B2-B,1.0,False
+shifted_by_transformation,Color Temperature,f1_score,max,B2-C,0.8870374715127722,False
+shifted_by_transformation,Color Temperature,fpr,min,B2-A,0.05952380952380951,False
+shifted_by_transformation,Color Temperature,image_auroc,max,B2-A,0.8959899749373434,False
+shifted_by_transformation,Color Temperature,average_precision,max,B2-A,0.947463001257081,False
+shifted_by_transformation,Color Temperature,pixel_auroc,max,B2-B,0.931445178358473,False
+shifted_by_transformation,Color Temperature,aupro,max,B2-B,0.8100215025159163,False
+shifted_by_transformation,Color Temperature,TN,max,B2-A,19.75,False
+shifted_by_transformation,Color Temperature,FP,min,B2-A,1.25,False
+shifted_by_transformation,Color Temperature,FN,min,B2-B,0.0,False
+shifted_by_transformation,Color Temperature,TP,max,B2-B,57.0,False
+shifted_by_transformation,Directional Shading,accuracy,max,B2-C,0.7916666666666666,False
+shifted_by_transformation,Directional Shading,precision,max,Baseline,0.8928777475575506,False
+shifted_by_transformation,Directional Shading,recall,max,B2-B,1.0,False
+shifted_by_transformation,Directional Shading,f1_score,max,B2-C,0.8653924797859242,False
+shifted_by_transformation,Directional Shading,fpr,min,Baseline,0.26190476190476186,False
+shifted_by_transformation,Directional Shading,image_auroc,max,Baseline,0.8467000835421888,False
+shifted_by_transformation,Directional Shading,average_precision,max,Baseline,0.9345692559052898,False
+shifted_by_transformation,Directional Shading,pixel_auroc,max,Baseline,0.9163720607958776,False
+shifted_by_transformation,Directional Shading,aupro,max,B2-B,0.7695812421481291,False
+shifted_by_transformation,Directional Shading,TN,max,Baseline,15.5,False
+shifted_by_transformation,Directional Shading,FP,min,Baseline,5.5,False
+shifted_by_transformation,Directional Shading,FN,min,B2-B,0.0,False
+shifted_by_transformation,Directional Shading,TP,max,B2-B,57.0,False

@@ -1,0 +1,13 @@
+category,method,perimetre,conditions,source,mean_ms,median_ms,p95_ms,n_images
+bottle,Baseline,après chargement et transformation,shifted,Prédictions,237.32505276762734,241.00925005041063,299.3307249969802,1660.0
+bottle,B2-A,chargement et transformation inclus,25 conditions,Résumé enregistré,380.1417197575456,365.3925000689924,487.4450401170179,
+bottle,B2-B,chargement et transformation inclus,shifted,Prédictions,242.147806084339,237.1680500000366,296.9870150000702,1660.0
+bottle,B2-C,chargement et transformation inclus,shifted,Prédictions,262.5059015060134,253.43100000009144,349.80918499995823,1660.0
+grid,Baseline,après chargement et transformation,shifted,Prédictions,230.80539858970624,224.67969999706838,285.0209049982368,1560.0
+grid,B2-A,après chargement et transformation,shifted,Prédictions,229.7013657051372,224.91905000060797,264.1011299994716,1560.0
+grid,B2-B,après chargement et transformation,shifted,Prédictions,224.06981878203413,221.78984999845852,250.64983000083882,1560.0
+grid,B2-C,après chargement et transformation,shifted,Prédictions,254.66722782075522,225.16290000203298,356.48492999789596,1560.0
+toothbrush,Baseline,après chargement et transformation,shifted,Prédictions,120.60920559518611,105.61589999997523,197.6036399999429,840.0
+toothbrush,B2-A,après chargement et transformation,shifted,Prédictions,120.78521809520073,108.87815000387491,176.82032499942576,840.0
+toothbrush,B2-B,après chargement et transformation,shifted,Prédictions,118.12843619058445,103.20855000099982,177.25633500485853,840.0
+toothbrush,B2-C,après chargement et transformation,shifted,Prédictions,141.90110369038717,135.47085000027437,194.0575249991524,840.0

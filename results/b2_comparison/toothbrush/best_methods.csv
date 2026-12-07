@@ -1,0 +1,88 @@
+scope,transformation,metric,direction,method,value,tie
+shifted,Toutes,accuracy,max,B2-A,0.830952380952381,False
+shifted,Toutes,precision,max,B2-A,0.8266710940756191,False
+shifted,Toutes,recall,max,B2-C,1.0,False
+shifted,Toutes,f1_score,max,B2-A,0.894451312904831,False
+shifted,Toutes,fpr,min,B2-A,0.5416666666666667,False
+shifted,Toutes,image_auroc,max,B2-C,0.9641666666666667,False
+shifted,Toutes,average_precision,max,B2-C,0.9856844121023915,False
+shifted,Toutes,pixel_auroc,max,B2-B,0.9888706668479786,False
+shifted,Toutes,aupro,max,B2-B,0.8772566119394908,False
+shifted,Toutes,TN,max,B2-A,5.5,False
+shifted,Toutes,FP,min,B2-A,6.5,False
+shifted,Toutes,FN,min,B2-C,0.0,False
+shifted,Toutes,TP,max,B2-C,30.0,False
+shifted_by_transformation,Brightness,accuracy,max,B2-A,0.8035714285714286,False
+shifted_by_transformation,Brightness,precision,max,B2-A,0.8020404169413315,False
+shifted_by_transformation,Brightness,recall,max,B2-C,1.0,False
+shifted_by_transformation,Brightness,f1_score,max,B2-A,0.8783948273172981,False
+shifted_by_transformation,Brightness,fpr,min,B2-A,0.625,False
+shifted_by_transformation,Brightness,image_auroc,max,B2-C,0.9770833333333334,False
+shifted_by_transformation,Brightness,average_precision,max,B2-C,0.9912931538827312,False
+shifted_by_transformation,Brightness,pixel_auroc,max,B2-B,0.9889252396007568,False
+shifted_by_transformation,Brightness,aupro,max,B2-C,0.8797600277144086,False
+shifted_by_transformation,Brightness,TN,max,B2-A,4.5,False
+shifted_by_transformation,Brightness,FP,min,B2-A,7.5,False
+shifted_by_transformation,Brightness,FN,min,B2-C,0.0,False
+shifted_by_transformation,Brightness,TP,max,B2-C,30.0,False
+shifted_by_transformation,Contrast,accuracy,max,B2-A,0.8690476190476191,False
+shifted_by_transformation,Contrast,precision,max,B2-A,0.8621708152958153,False
+shifted_by_transformation,Contrast,recall,max,B2-C,1.0,False
+shifted_by_transformation,Contrast,f1_score,max,B2-A,0.9146239065593904,False
+shifted_by_transformation,Contrast,fpr,min,B2-A,0.39583333333333337,False
+shifted_by_transformation,Contrast,image_auroc,max,B2-C,0.9736111111111113,False
+shifted_by_transformation,Contrast,average_precision,max,B2-C,0.9894606415527578,False
+shifted_by_transformation,Contrast,pixel_auroc,max,B2-B,0.9891140448018173,False
+shifted_by_transformation,Contrast,aupro,max,B2-B,0.8803476037708602,False
+shifted_by_transformation,Contrast,TN,max,B2-A,7.25,False
+shifted_by_transformation,Contrast,FP,min,B2-A,4.75,False
+shifted_by_transformation,Contrast,FN,min,B2-C,0.0,False
+shifted_by_transformation,Contrast,TP,max,B2-C,30.0,False
+shifted_by_transformation,Gamma,accuracy,max,B2-A,0.7976190476190477,False
+shifted_by_transformation,Gamma,precision,max,Baseline,0.7905760905760906,False
+shifted_by_transformation,Gamma,recall,max,B2-C,1.0,False
+shifted_by_transformation,Gamma,f1_score,max,B2-A,0.8764716031340072,False
+shifted_by_transformation,Gamma,fpr,min,Baseline,0.6666666666666667,False
+shifted_by_transformation,Gamma,image_auroc,max,B2-C,0.9715277777777778,False
+shifted_by_transformation,Gamma,average_precision,max,B2-C,0.9886715278360378,False
+shifted_by_transformation,Gamma,pixel_auroc,max,B2-B,0.9890230407137116,False
+shifted_by_transformation,Gamma,aupro,max,B2-A,0.8786307750925746,False
+shifted_by_transformation,Gamma,TN,max,Baseline,4.0,False
+shifted_by_transformation,Gamma,FP,min,Baseline,8.0,False
+shifted_by_transformation,Gamma,FN,min,B2-C,0.0,False
+shifted_by_transformation,Gamma,TP,max,B2-C,30.0,False
+shifted_by_transformation,Color Temperature,accuracy,max,B2-A,0.7797619047619048,False
+shifted_by_transformation,Color Temperature,precision,max,B2-A,0.7681788931788932,False
+shifted_by_transformation,Color Temperature,recall,max,Baseline,1.0,True
+shifted_by_transformation,Color Temperature,recall,max,B2-A,1.0,True
+shifted_by_transformation,Color Temperature,recall,max,B2-C,1.0,True
+shifted_by_transformation,Color Temperature,f1_score,max,B2-A,0.8678199909543194,False
+shifted_by_transformation,Color Temperature,fpr,min,B2-A,0.7708333333333334,False
+shifted_by_transformation,Color Temperature,image_auroc,max,B2-C,0.9520833333333333,False
+shifted_by_transformation,Color Temperature,average_precision,max,B2-C,0.9810165877303635,False
+shifted_by_transformation,Color Temperature,pixel_auroc,max,B2-B,0.9881751464160493,False
+shifted_by_transformation,Color Temperature,aupro,max,B2-B,0.8714093610994238,False
+shifted_by_transformation,Color Temperature,TN,max,B2-A,2.75,False
+shifted_by_transformation,Color Temperature,FP,min,B2-A,9.25,False
+shifted_by_transformation,Color Temperature,FN,min,Baseline,0.0,True
+shifted_by_transformation,Color Temperature,FN,min,B2-A,0.0,True
+shifted_by_transformation,Color Temperature,FN,min,B2-C,0.0,True
+shifted_by_transformation,Color Temperature,TP,max,Baseline,30.0,True
+shifted_by_transformation,Color Temperature,TP,max,B2-A,30.0,True
+shifted_by_transformation,Color Temperature,TP,max,B2-C,30.0,True
+shifted_by_transformation,Directional Shading,accuracy,max,B2-A,0.9047619047619048,False
+shifted_by_transformation,Directional Shading,precision,max,B2-A,0.9130208333333333,False
+shifted_by_transformation,Directional Shading,recall,max,B2-C,1.0,False
+shifted_by_transformation,Directional Shading,f1_score,max,B2-A,0.9349462365591398,False
+shifted_by_transformation,Directional Shading,fpr,min,Baseline,0.22916666666666666,True
+shifted_by_transformation,Directional Shading,fpr,min,B2-A,0.22916666666666666,True
+shifted_by_transformation,Directional Shading,image_auroc,max,B2-C,0.9465277777777779,False
+shifted_by_transformation,Directional Shading,average_precision,max,B2-C,0.9779801495100675,False
+shifted_by_transformation,Directional Shading,pixel_auroc,max,B2-B,0.989115862707558,False
+shifted_by_transformation,Directional Shading,aupro,max,B2-B,0.8801489105248534,False
+shifted_by_transformation,Directional Shading,TN,max,Baseline,9.25,True
+shifted_by_transformation,Directional Shading,TN,max,B2-A,9.25,True
+shifted_by_transformation,Directional Shading,FP,min,Baseline,2.75,True
+shifted_by_transformation,Directional Shading,FP,min,B2-A,2.75,True
+shifted_by_transformation,Directional Shading,FN,min,B2-C,0.0,False
+shifted_by_transformation,Directional Shading,TP,max,B2-C,30.0,False

@@ -1,0 +1,5 @@
+method,num_patches,memory_bank_mib,alignment_mib,total_mib,alignment_status
+Baseline,12073,17.68505859375,0.0,17.68505859375,Disponible
+B2-A,12073,17.68505859375,0.076171875,17.76123046875,Disponible
+B2-B,12073,17.68505859375,,,Non renseigné dans le CSV source
+B2-C,12073,17.68505859375,7.8857421875,25.57080078125,Disponible

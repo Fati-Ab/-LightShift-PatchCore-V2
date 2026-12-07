@@ -1,0 +1,37 @@
+category,layer,drift,metric,source,n,spearman,statut
+bottle,layer2,mean_drift,image_auroc,B2-A avant alignement,20,-0.26350179957747305,calculé
+bottle,layer2,mean_drift,aupro,B2-A avant alignement,20,-0.5052631578947367,calculé
+bottle,layer2,mean_drift,fpr,B2-A avant alignement,20,0.4643152483200011,calculé
+bottle,layer2,std_drift,image_auroc,B2-A avant alignement,20,-0.25919972938028973,calculé
+bottle,layer2,std_drift,aupro,B2-A avant alignement,20,-0.44360902255639095,calculé
+bottle,layer2,std_drift,fpr,B2-A avant alignement,20,0.35465285298814164,calculé
+bottle,layer3,mean_drift,image_auroc,B2-A avant alignement,20,-0.2656528346760646,calculé
+bottle,layer3,mean_drift,aupro,B2-A avant alignement,20,-0.49022556390977445,calculé
+bottle,layer3,mean_drift,fpr,B2-A avant alignement,20,0.44176057126593077,calculé
+bottle,layer3,std_drift,image_auroc,B2-A avant alignement,20,-0.33556147538029224,calculé
+bottle,layer3,std_drift,aupro,B2-A avant alignement,20,-0.5684210526315789,calculé
+bottle,layer3,std_drift,fpr,B2-A avant alignement,20,0.45031579359678514,calculé
+grid,layer2,mean_drift,image_auroc,Baseline,20,-0.4986837509487792,calculé
+grid,layer2,mean_drift,aupro,Baseline,20,-0.5172932330827068,calculé
+grid,layer2,mean_drift,fpr,Baseline,20,0.35278212511695256,calculé
+grid,layer2,std_drift,image_auroc,Baseline,20,-0.4716059002185285,calculé
+grid,layer2,std_drift,aupro,Baseline,20,-0.5669172932330827,calculé
+grid,layer2,std_drift,fpr,Baseline,20,0.30284492932414175,calculé
+grid,layer3,mean_drift,image_auroc,Baseline,20,-0.6333208420797465,calculé
+grid,layer3,mean_drift,aupro,Baseline,20,-0.651127819548872,calculé
+grid,layer3,mean_drift,fpr,Baseline,20,0.5130644148390382,calculé
+grid,layer3,std_drift,image_auroc,Baseline,20,-0.8100790343466593,calculé
+grid,layer3,std_drift,aupro,Baseline,20,-0.7458646616541352,calculé
+grid,layer3,std_drift,fpr,Baseline,20,0.7047588115920855,calculé
+toothbrush,layer2,mean_drift,image_auroc,Baseline,20,0.12269484674478666,calculé
+toothbrush,layer2,mean_drift,aupro,Baseline,20,-0.11578947368421057,calculé
+toothbrush,layer2,mean_drift,fpr,Baseline,20,0.5710385855382537,calculé
+toothbrush,layer2,std_drift,image_auroc,Baseline,20,0.08882203629377203,calculé
+toothbrush,layer2,std_drift,aupro,Baseline,20,-0.3383458646616543,calculé
+toothbrush,layer2,std_drift,fpr,Baseline,20,0.5862662811526073,calculé
+toothbrush,layer3,mean_drift,image_auroc,Baseline,20,0.05645468408502449,calculé
+toothbrush,layer3,mean_drift,aupro,Baseline,20,-0.19699248120300755,calculé
+toothbrush,layer3,mean_drift,fpr,Baseline,20,0.6928601504530811,calculé
+toothbrush,layer3,std_drift,image_auroc,Baseline,20,-0.12420030498705391,calculé
+toothbrush,layer3,std_drift,aupro,Baseline,20,-0.4601503759398497,calculé
+toothbrush,layer3,std_drift,fpr,Baseline,20,0.8154431001486262,calculé

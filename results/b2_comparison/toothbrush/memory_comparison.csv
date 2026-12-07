@@ -1,0 +1,5 @@
+method,num_patches,memory_bank_mib,alignment_mib,example_feature_tensors_mib,total_mib,alignment_status
+Baseline,2038,2.9853515625,0.0,,2.9853515625,Disponible
+B2-A,2038,2.9853515625,0.076171875,,3.0615234375,Disponible
+B2-B,2038,2.9853515625,0.0029296875,1.1484375,2.98828125,Disponible
+B2-C,2038,2.9853515625,7.8857421875,,10.87109375,Disponible
