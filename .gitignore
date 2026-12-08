@@ -2,8 +2,7 @@
 .venv/
 venv/
 
-# Dataset MVTec AD
-data/
+
 
 # Python
 __pycache__/
