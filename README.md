@@ -154,6 +154,85 @@ Chaque catégorie est évaluée sur 25 conditions expérimentales, dont 20 condi
 
 La comparaison globale des quatre méthodes représente 240 combinaisons catégorie-méthode-condition perturbée.
 
+## B1 – Invariant Memory Bank
+
+B1 vise à rendre la mémoire PatchCore plus robuste aux changements photométriques, sans réentraîner ResNet18. Pour chaque image normale du split `reference`, le pipeline conserve l'image originale et crée une seule variante photométrique. Les deux vues enrichissent ainsi la représentation des apparences normales dans la Memory Bank.
+
+### Augmentations et construction de la mémoire
+
+Les transformations sont réutilisées depuis `src/lighting_shift.py`. Le protocole B1 Bottle sélectionne dix couples transformation-facteur parmi les options disponibles :
+
+| Transformation | Facteurs choisis pour B1 |
+|---|---|
+| Brightness | 0.7, 1.3 |
+| Contrast | 0.7, 1.3 |
+| Gamma | 0.7, 1.5 |
+| Color Temperature | -0.15, 0.15 |
+| Directional Shading | 0.2, 0.4 |
+
+`assign_balanced_augmentations()` répartit ces dix options de façon équilibrée et reproductible avec `seed=42`. Avec 99 images, chaque option est attribuée 9 ou 10 fois. `augment_reference_images()` charge chaque image normale, conserve l'originale et applique une seule transformation à une copie, sans écrire d'image augmentée sur disque.
+
+`build_invariant_memory_bank()` dans `src/b1_patchcore.py` reçoit les 99 chemins du split `reference` définis par `artifacts/bottle_splits.csv`. Chaque source donne deux vues, soit 198 vues. Le prétraitement reste celui de Vanilla : redimensionnement à 224 × 224, conversion en tenseur et normalisation ImageNet. L'extracteur ResNet18 gelé utilise Layer2 et Layer3 ; leurs caractéristiques sont assemblées en patches de 384 dimensions, avec 784 patches par vue. La banque complète contient donc 155 232 vecteurs avant réduction.
+
+La fonction de construction renvoie la banque complète, sans appliquer le coreset. L'appelant réutilise `select_coreset()` de `src/patchcore.py`, avec le même algorithme que Vanilla, un ratio de 5 % et `seed=42`. Le ratio est ajusté à la taille doublée de la banque afin d'obtenir la même taille finale que Vanilla : **7 761 vecteurs de 384 dimensions**, stockés en `float32`.
+
+Le dépôt ne fournit pas de commande CLI dédiée à la construction B1. Depuis la racine du projet, la commande PowerShell suivante compose les fonctions présentes dans le code. Elle s'arrête si le fichier de sortie existe déjà, pour ne pas écraser une mémoire :
+
+```powershell
+@'
+from pathlib import Path
+import torch
+from src.config import ARTIFACTS_DIR, get_split_images
+from src.patchcore import load_feature_extractor, select_coreset
+from src.b1_patchcore import build_invariant_memory_bank
+
+paths = get_split_images("reference", ARTIFACTS_DIR / "bottle_splits.csv")
+assert len(paths) == 99, f"99 images reference attendues, {len(paths)} trouvées"
+output_path = ARTIFACTS_DIR / "bottle_memory_bank_b1.pt"
+if output_path.exists():
+    raise FileExistsError(f"La mémoire existe déjà : {output_path}")
+extractor = load_feature_extractor()
+full_bank = build_invariant_memory_bank(paths, extractor, seed=42)
+b1_bank = select_coreset(full_bank, ratio=0.05, seed=42)
+assert tuple(b1_bank.shape) == (7761, 384), tuple(b1_bank.shape)
+torch.save(b1_bank, output_path)
+print(f"Mémoire B1 enregistrée : {output_path} — {tuple(b1_bank.shape)}")
+'@ | python
+```
+
+Cette commande utilise les poids ResNet18 locaux attendus par `load_feature_extractor()`. Elle ne lance pas de téléchargement automatique.
+
+### Évaluation Vanilla vs B1
+
+Le point d'entrée réel est `src/b1_evaluation.py`. L'évaluation charge les mémoires `artifacts/bottle_memory_bank.pt` et `artifacts/bottle_memory_bank_b1.pt`, vérifie leur forme `(7761, 384)` et ajuste un index k-NN indépendant sur chaque mémoire. Elle utilise les mêmes 83 images Bottle du dossier `data/mvtec_ad/bottle/test/`, leurs mêmes labels et masques Ground Truth pour les deux méthodes.
+
+Les cinq transformations sont évaluées avec tous les facteurs déclarés dans `TRANSFORMATIONS`, soit 25 conditions, neutres comprises. Pour chaque image et condition, la transformation est appliquée une fois ; ResNet18 extrait les patches une fois ; les mêmes patches sont ensuite interrogés contre les deux index k-NN. Le score d'image est le maximum des distances euclidiennes au plus proche voisin des patches. Le split test sert uniquement à l'évaluation, jamais à construire les banques ni à calibrer un seuil. Les mesures rapportées sont Image AUROC, Average Precision, Pixel AUROC et AUPRO, sans métrique dépendante d'un seuil.
+
+Pour lancer le point d'entrée depuis la racine du dépôt :
+
+```powershell
+python -m src.b1_evaluation
+```
+
+Le dossier par défaut est `results/b1_vs_vanilla/bottle/`. Le module refuse de réutiliser un dossier non vide. Comme ce projet contient déjà une exécution complète à cet emplacement, cette commande s'arrêtera sur la garde anti-écrasement. Pour une nouvelle exécution, appeler la fonction réelle avec un nouveau sous-dossier dédié, par exemple :
+
+```powershell
+python -c "from src.b1_evaluation import run_b1_vs_vanilla_evaluation; run_b1_vs_vanilla_evaluation(output_dir='results/b1_vs_vanilla/bottle/run_2')"
+```
+
+Les fichiers produits comprennent `predictions.csv`, `metrics_by_condition.csv`, `metrics_summary.csv`, `config.json` et `run_status.json`. Les checkpoints par condition sont dans `condition_checkpoints/`. Si les cartes sont activées (par défaut), elles sont enregistrées séparément sous `anomaly_maps/vanilla/` et `anomaly_maps/b1/`. Le statut `complete` n'est écrit qu'après la sauvegarde des résultats finaux ; un répertoire partiel n'est pas repris automatiquement et doit être remplacé par une nouvelle destination.
+
+### Résultats moyens — Bottle
+
+Les valeurs ci-dessous sont les moyennes arithmétiques **non pondérées** des 25 conditions évaluées sur la catégorie Bottle. Les 25 conditions ont fourni une valeur valide pour chacune de ces métriques.
+
+| Metric | Vanilla | B1 |
+|---|---:|---:|
+| Image AUROC | 0.9898 | 0.9997 |
+| Average Precision | 0.9970 | 0.9999 |
+| Pixel AUROC | 0.9743 | 0.9810 |
+| AUPRO | 0.9073 | 0.9308 |
+
 ## 9. Méthodes d'alignement B2
 
 ### B2-A — AdaBN
