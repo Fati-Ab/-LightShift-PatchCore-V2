@@ -32,7 +32,7 @@ Le projet étudie deux aspects complémentaires :
 | Méthode | Description | Statut |
 |---|---|---|
 | PatchCore Baseline | Détection d'anomalies avec une Memory Bank de référence | Terminé |
-| B1 | Construction d'une Memory Bank robuste aux variations photométriques | À intégrer |
+| B1 | Construction d'une Memory Bank robuste aux variations photométriques | Terminé |
 | B2-A — AdaBN | Alignement des moyennes et des écarts-types des caractéristiques | Terminé |
 | B2-B — Instance Normalization | Alignement individuel des caractéristiques de chaque image | Terminé |
 | B2-C — CORAL | Alignement des statistiques de covariance | Terminé |
